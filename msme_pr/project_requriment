@@ -1,0 +1,452 @@
+PROJECT PLAN
+Real-Time Supply–Demand Balancing System for MSMEs
+1️⃣ Project Objective
+
+Develop a lightweight backend system that continuously balances:
+
+Customer demand
+
+Inventory availability
+
+Production capacity
+
+Supplier supply
+
+and produces:
+
+✅ real-time alerts
+✅ actionable recommendations
+✅ short-term operational decisions
+
+The system acts as a central operational control tower.
+
+2️⃣ Project Scope
+Included
+
+Centralized operational data storage
+
+Demand & supply monitoring
+
+Stock projection calculations
+
+Capacity validation
+
+Automated alert generation
+
+Recommendation engine
+
+Background automation
+
+Excluded (for project phase)
+
+Complex AI models
+
+ERP integrations
+
+Financial accounting
+
+Long-term planning analytics
+
+3️⃣ System Components (High-Level)
+
+The project consists of five backend subsystems:
+
+System	Purpose
+Data Management Layer	Store operational data
+Operational Modules	Orders, inventory, suppliers
+Balancing Engine	Core decision logic
+Alert & Recommendation System	Decision output
+Automation Layer	Continuous execution
+4️⃣ Development Phases
+✅ PHASE 1 — Foundation & Data Modeling
+Goal
+
+Create a structured operational database representing MSME workflows.
+
+Activities
+
+Define entities involved in supply chain
+
+Design relational data model
+
+Establish data relationships
+
+Prepare initial datasets
+
+Deliverables
+
+Database schema finalized
+
+Core tables created
+
+Test data available
+
+Data relationships validated
+
+Success Criteria
+
+System can represent:
+
+products
+
+stock
+
+demand
+
+supply
+
+capacity
+
+✅ PHASE 2 — Core Backend Infrastructure
+Goal
+
+Create stable backend environment.
+
+Activities
+
+Setup Node.js server architecture
+
+Configure environment management
+
+Establish database connectivity
+
+Define API structure standard
+
+Implement error handling framework
+
+Deliverables
+
+Running backend server
+
+Database connection layer
+
+API routing structure
+
+Logging capability
+
+Success Criteria
+
+Backend responds reliably to API requests.
+
+✅ PHASE 3 — Operational Data Modules
+
+This phase builds data ingestion capability.
+
+3.1 Product Management Module
+
+Purpose:
+Define items being planned.
+
+Outputs:
+
+Product master records
+
+Planning parameters (safety stock, lead time)
+
+3.2 Inventory Module
+
+Purpose:
+Maintain current operational stock.
+
+Tracks:
+
+On-hand quantity
+
+Work-in-progress
+
+Reserved stock
+
+Outcome:
+System knows current supply position.
+
+3.3 Demand Module (Orders)
+
+Purpose:
+Capture customer demand timeline.
+
+Tracks:
+
+quantities
+
+delivery dates
+
+order status
+
+Outcome:
+System knows future demand.
+
+3.4 Supplier & Purchase Module
+
+Purpose:
+Track incoming supply.
+
+Tracks:
+
+suppliers
+
+purchase orders
+
+expected arrivals
+
+Outcome:
+System knows future replenishment.
+
+3.5 Capacity Module
+
+Purpose:
+Define production limits.
+
+Tracks:
+
+daily capacity
+
+machine limits
+
+shift availability
+
+Outcome:
+System understands production constraints.
+
+Phase Deliverable
+
+Complete operational dataset representing factory reality.
+
+✅ PHASE 4 — Balancing Engine Development (CORE PHASE)
+Goal
+
+Create automated tactical planning logic.
+
+Engine Responsibilities
+
+Collect operational data
+
+Simulate short-term future state
+
+Detect imbalance conditions
+
+Generate decisions
+
+Analytical Functions
+Demand Projection
+
+Estimate short-term consumption.
+
+Inventory Projection
+
+Simulate stock across future days.
+
+Capacity Check
+
+Compare required production vs available capacity.
+
+Risk Detection
+
+Identify:
+
+stockout risks
+
+excess inventory
+
+overload situations
+
+Deliverables
+
+Automated balancing logic
+
+Projection calculations
+
+Risk identification system
+
+Success Criteria
+
+System predicts operational problems before they occur.
+
+✅ PHASE 5 — Alert System
+Goal
+
+Convert analysis into understandable operational signals.
+
+Alert Types
+
+Stockout warning
+
+Overstock warning
+
+Capacity overload
+
+Supplier delay risk
+
+Alert Characteristics
+
+severity level
+
+timestamp
+
+related product
+
+explanation message
+
+Deliverables
+
+Persistent alert records generated automatically.
+
+✅ PHASE 6 — Recommendation Engine
+Goal
+
+Provide decision assistance.
+
+Recommendation Examples
+
+Advance production
+
+Delay production
+
+Expedite purchase
+
+Reduce batch size
+
+Reallocate stock
+
+Logic Nature
+
+Rule-based decision engine using:
+
+urgency
+
+lead time
+
+shortage level
+
+capacity availability
+
+Deliverables
+
+Action suggestions linked to alerts.
+
+✅ PHASE 7 — Automation Layer
+Goal
+
+Make system continuous and real-time.
+
+Activities
+
+Implement periodic execution cycle
+
+Schedule balancing recalculation
+
+Refresh alerts automatically
+
+Execution Cycle
+Collect Data
+→ Run Balancing
+→ Generate Alerts
+→ Generate Recommendations
+→ Store Results
+Deliverables
+
+System updates without manual triggering.
+
+✅ PHASE 8 — System Validation
+Goal
+
+Verify real operational scenarios.
+
+Test Scenarios
+
+Sudden demand increase
+
+Supplier delay
+
+Low inventory
+
+Capacity overload
+
+Excess stock buildup
+
+Expected Result
+
+System produces correct alerts and recommendations.
+
+✅ PHASE 9 — Stabilization & Optimization
+Activities
+
+performance tuning
+
+query optimization
+
+duplicate alert prevention
+
+validation rules
+
+data consistency checks
+
+Deliverables
+
+Stable backend suitable for MSME usage.
+
+5️⃣ Data Flow Lifecycle
+
+System operation cycle:
+
+Operational Data Entered
+        ↓
+Database Updated
+        ↓
+Balancing Engine Runs
+        ↓
+Future State Simulated
+        ↓
+Risks Detected
+        ↓
+Alerts Created
+        ↓
+Recommendations Generated
+6️⃣ Expected Project Outcomes
+
+After completion:
+
+MSME planners see shortages early
+
+Less emergency purchasing
+
+Reduced overstock
+
+Faster operational decisions
+
+Improved service reliability
+
+7️⃣ Project Milestones
+Milestone	Result
+M1	Database completed
+M2	Backend operational
+M3	Operational modules ready
+M4	Balancing engine active
+M5	Alerts generated automatically
+M6	Recommendations working
+M7	Continuous automation achieved
+8️⃣ Final Deliverable
+
+A backend system capable of:
+
+continuously evaluating supply vs demand
+
+predicting operational imbalance
+
+recommending corrective actions
+
+supporting MSME decision-making in near real time
+# db relation ship
+products
+   │
+   ├── inventory
+   ├── orders
+   ├── purchase_orders
+   ├── capacity
+   ├── alerts
+   └── recommendations
+
+suppliers
+   └── purchase_orders
+
+alerts
+   └── recommendations
